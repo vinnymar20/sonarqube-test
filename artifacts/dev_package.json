@@ -8,7 +8,7 @@
 	},
 	"name": "sonarqube-test",
 	"description": null,
-	"ver": "26.11.30.1053",
+	"ver": "26.11.30.1107",
 	"enableCICD": true,
 	"internalReadOnly": false,
 	"oeVersion": null,
