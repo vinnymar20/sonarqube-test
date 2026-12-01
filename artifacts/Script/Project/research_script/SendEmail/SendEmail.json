@@ -8,7 +8,7 @@
 	"agents": [],
 	"apis": [],
 	"name": "SendEmail",
-	"ver": "26.11.30.1311",
+	"ver": "26.12.01.1109",
 	"description": null,
 	"folder": "",
 	"content": "file:///content.js",
